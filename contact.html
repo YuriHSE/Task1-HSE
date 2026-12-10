@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Форма обратной связи студента ВШЭ">
+    <title>Обратная связь - Студент ВШЭ</title>
+</head>
+<body>
+    <header>
+        <h1>Связаться со мной</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="contact.html">Обратная связь</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <article>
+                <h2>Форма обратной связи</h2>
+                <p>Если у вас есть вопросы по учебе, предложения о сотрудничестве или вы просто хотите поздороваться, заполните форму ниже.</p>
+
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Контактная информация</legend>
+
+                        <p>
+                            <label for="name">Ваше имя:</label><br>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                        </p>
+
+                        <p>
+                            <label for="email">Ваш Email:</label><br>
+                            <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Сообщение</legend>
+
+                        <p>
+                            <label for="topic">Тема обращения:</label><br>
+                            <select id="topic" name="topic">
+                                <optgroup label="Учеба">
+                                    <option value="schedule">Вопрос по расписанию</option>
+                                    <option value="grades">Вопрос по оценкам</option>
+                                </optgroup>
+                                <optgroup label="Другое">
+                                    <option value="cooperation">Сотрудничество</option>
+                                    <option value="other">Другое</option>
+                                </optgroup>
+                            </select>
+                        </p>
+
+                        <p>
+                            <label for="message">Текст сообщения:</label><br>
+                            <textarea id="message" name="message" rows="5" cols="40" placeholder="Напишите ваше сообщение здесь..." required></textarea>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">Я даю согласие на обработку персональных данных</label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Отправить</button>
+                        <button type="reset">Очистить</button>
+                    </p>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Другие способы связи</h3>
+        <p>Вы также можете написать мне на почту:</p>
+        <ul>
+            <li><a href="mailto:student@hse.ru">student@hse.ru</a></li>
+            <li><a href="tel:+79990000000">+7 (999) 000-00-00</a></li>
+        </ul>
+    </aside>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Студент ВШЭ. Все права защищены.</p>
+        <address>
+            <p>Москва, МИЭМ</p>
+        </address>
+    </footer>
+
+</body>
+</html>
