@@ -5,6 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Форма обратной связи студента ВШЭ">
     <title>Обратная связь - Студент ВШЭ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        legend::before {
+            content: "▸ ";
+            color: #ff6600;
+            margin-right: 4px;
+        }
+
+        label[for="name"]::after,
+        label[for="email"]::after,
+        label[for="message"]::after {
+            content: " *";
+            color: #ff6600;
+        }
+
+        input[type="checkbox"] + label {
+            cursor: pointer;
+            user-select: none;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -18,13 +38,15 @@
         </ul>
     </nav>
 
-    <main>
+    <main id="page-content">
         <section>
             <article>
                 <h2>Форма обратной связи</h2>
-                <p>Если у вас есть вопросы по учебе, предложения о сотрудничестве или вы просто хотите поздороваться, заполните форму ниже.</p>
+                <p style="background: #fff3cd; padding: 12px; border-radius: 6px; border-left: 4px solid #ffc107;">
+                    Если у вас есть вопросы по учебе, предложения о сотрудничестве или вы просто хотите поздороваться, заполните форму ниже.
+                </p>
 
-                <form action="#" method="post">
+                <form id="feedback-form" action="#" method="post">
                     <fieldset>
                         <legend>Контактная информация</legend>
 
@@ -92,6 +114,5 @@
             <p>Москва, МИЭМ</p>
         </address>
     </footer>
-
 </body>
 </html>
