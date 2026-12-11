@@ -4,11 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Главная страница студента ВШЭ">
-    <title>студент ВШЭ</title>
+    <title>Я студент ВШЭ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .important-text {
+            color: #0066cc !important;
+        }
+
+        figcaption::before {
+            content: "📷 ";
+        }
+
+        main section + section {
+            margin-top: 30px;
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1>студент ВШЭ</h1>
+        <h1>Я студент ВШЭ</h1>
     </header>
 
     <nav>
@@ -18,12 +32,21 @@
         </ul>
     </nav>
 
-    <main>
+    <main id="page-content">
         <section>
             <article>
                 <h2>Обо мне</h2>
                 <p>Привет! Меня зовут <strong>Юрий</strong>, и я учусь в <abbr title="Высшая Школа Экономики">ВШЭ</abbr> на факультете <i>МИЭМ</i>.</p>
-                <p>Моя специализация — <em>прикладная математика</em></p>
+                <!-- ★ Класс highlight -->
+                <p>Моя специализация — <em class="highlight">прикладная математика</em></p>
+
+                <p style="color: #8a2be2; font-weight: bold;">
+                    inline стиль
+                </p>
+
+                <p style="color: red;" class="important-text">
+                    !important поверх inline
+                </p>
 
                 <h3>Расписание на неделю:</h3>
                 <ol>
@@ -32,7 +55,7 @@
                 </ol>
 
                 <p>Дата начала моего обучения: <time datetime="2023-09-01">1 сентября 2023 года</time>.</p>
-                
+
                 <blockquote cite="https://www.hse.ru/">
                     <p>«Официальный сайт ВШЭ»</p>
                 </blockquote>
@@ -45,7 +68,7 @@
                 <img src="miem.jpeg" alt="МИЭМ" width="400">
                 <figcaption>МИЭМ</figcaption>
             </figure>
-            
+
             <p>Полезные ресурсы: <a href="https://www.hse.ru/" target="_blank">Официальный сайт ВШЭ</a></p>
         </section>
     </main>
@@ -66,6 +89,5 @@
             <p>Москва, МИЭМ</p>
         </address>
     </footer>
-
 </body>
 </html>
